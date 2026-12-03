@@ -1,1 +1,1 @@
-# Networking
+Deploying an nginx web server on AWS EC2 with a custiom domain.
