@@ -14,3 +14,15 @@ Install and configure the NGINX web server.
 Configure AWS Security Groups to allow HTTP traffic.
 Create a DNS A record pointing the domain to the EC2 public IPv4 address.
 Access the NGINX landing page through the custom domain.
+
+
+Technologies and Services Used
+
+AWS EC2	
+Amazon Linux 
+NGINX	
+Cloudflare 
+DNS A Record	
+AWS Security Groups	
+HTTP
+SSH	
